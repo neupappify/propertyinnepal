@@ -29,8 +29,8 @@ export default async function TeamPage() {
 
   return (
     <>
-      <section className="mx-auto max-w-[1440px] px-6 pb-12 pt-12 lg:px-8 lg:pt-16">
-        <div className="rounded-[2rem] border border-slate-200 bg-white px-6 py-10 shadow-sm sm:px-8 lg:px-10">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-10 pt-10 sm:px-8 lg:px-10 lg:pt-14">
+        <div className="max-w-5xl pb-8 sm:pb-10">
           <p className="text-xs font-semibold uppercase tracking-[0.32em] text-brand-deep/75">
             Our Team
           </p>
@@ -44,14 +44,14 @@ export default async function TeamPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1440px] px-6 pb-12 lg:px-8 lg:pb-16">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-12 sm:px-8 lg:px-10 lg:pb-16">
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {teamMembers.map((member) => (
             <article
               key={member.name}
               className="group"
             >
-              <div className="relative aspect-[4/4.5] overflow-hidden rounded-[1.5rem] border border-slate-200/80 bg-slate-100 shadow-sm transition-colors duration-300 group-hover:border-brand-deep group-hover:ring-2 group-hover:ring-brand-deep/30">
+              <div className="relative aspect-[4/4.5] overflow-hidden rounded-2xl bg-slate-100">
                 <img
                   src={member.image || "/logo.png"}
                   alt={member.name}
@@ -149,8 +149,8 @@ export default async function TeamPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1440px] px-6 pb-16 lg:px-8 lg:pb-24">
-        <div className="rounded-[2rem] border border-slate-200 bg-[linear-gradient(135deg,#ffffff,#f5f9ff)] px-6 py-10 shadow-sm sm:px-8">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-16 sm:px-8 lg:px-10 lg:pb-24">
+        <div className="border-t border-slate-200 pt-8">
           <p className="text-xs font-semibold uppercase tracking-[0.32em] text-brand-deep/75">
             Join Our Team
           </p>

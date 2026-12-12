@@ -3,26 +3,31 @@ export const socialLinks = [
     href: "https://www.facebook.com/propertyinnepal",
     label: "Facebook",
     icon: "facebook",
+    color: "text-[#1877F2]",
   },
   {
     href: "https://lnkd.in/dtQf3FNG",
     label: "Instagram",
     icon: "instagram",
+    color: "text-[#E4405F]",
   },
   {
     href: "https://lnkd.in/daKpW9pa",
     label: "TikTok",
     icon: "tiktok",
+    color: "text-[#111111]",
   },
   {
     href: "https://lnkd.in/dtQV_Fui",
     label: "YouTube",
     icon: "youtube",
+    color: "text-[#FF0000]",
   },
   {
     href: "https://www.linkedin.com/company/property-in-nepal-pvt-ltd-15814b238",
     label: "LinkedIn",
     icon: "linkedin",
+    color: "text-[#0A66C2]",
   },
 ] as const;
 

@@ -15,7 +15,7 @@ export function FloatingSocialRail() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={item.label}
-            className="inline-flex size-10 items-center justify-center rounded-r-[1.1rem] rounded-l-[0.95rem] border border-white/25 bg-white/12 text-slate-700/80 shadow-[inset_0_1px_0_rgba(255,255,255,0.42)] transition duration-200 hover:border-white/50 hover:bg-white/26 hover:text-brand-deep hover:shadow-[0_10px_22px_rgba(15,23,42,0.12),inset_0_1px_0_rgba(255,255,255,0.56)] focus-visible:border-white/55 focus-visible:bg-white/30 focus-visible:text-brand-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300/30"
+            className={`inline-flex size-10 items-center justify-center rounded-r-[1.1rem] rounded-l-[0.95rem] border border-white/25 bg-white/12 ${item.color} shadow-[inset_0_1px_0_rgba(255,255,255,0.42)] transition duration-200 hover:border-white/50 hover:bg-white/26 hover:shadow-[0_10px_22px_rgba(15,23,42,0.12),inset_0_1px_0_rgba(255,255,255,0.56)] focus-visible:border-white/55 focus-visible:bg-white/30 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300/30`}
           >
             <SocialIcon icon={item.icon} className="size-4.5" />
           </a>

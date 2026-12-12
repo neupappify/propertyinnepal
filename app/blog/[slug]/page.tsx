@@ -37,57 +37,54 @@ export default async function BlogDetailsPage({ params }: BlogDetailsPageProps) 
 
   return (
     <>
-      <section className="mx-auto max-w-[1440px] px-6 pb-10 pt-12 lg:px-8 lg:pt-16">
-        <article className="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-          <p className="text-xs font-semibold uppercase tracking-[0.32em] text-brand-deep/75">
-            Blog
-          </p>
-          <h1 className="mt-4 max-w-4xl text-4xl font-semibold leading-tight text-slate-950 sm:text-5xl">
+      <section className="section-tone-white mx-auto max-w-[1440px] px-6 pb-8 pt-10 lg:px-8 lg:pt-14">
+        <article className="mx-auto max-w-5xl">
+          <Link href="/blogs" className="inline-flex items-center gap-2 text-sm font-semibold text-brand-deep transition hover:text-brand">
+            <span aria-hidden="true">←</span> All articles
+          </Link>
+          <h1 className="mt-3 max-w-4xl text-4xl font-semibold leading-[1.08] tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
             {blog.title}
           </h1>
-          <div className="mt-4 flex flex-wrap gap-3 text-sm text-slate-600">
-            <p>By {blog.author?.name ?? "Property in Nepal"}</p>
-            <p>•</p>
+          <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-slate-500">
+            <p className="font-medium text-slate-700">{blog.author?.name ?? "Property in Nepal"}</p>
+            <span aria-hidden="true" className="text-slate-300">/</span>
             <p>{blog.created_at_human ?? blog.created_at}</p>
-            <p>•</p>
+            <span aria-hidden="true" className="text-slate-300">/</span>
             <p>{blog.views} views</p>
+          </div>
+          <div className="mt-8 overflow-hidden rounded-2xl bg-slate-100 sm:mt-10">
+            <img
+              src={blog.banner}
+              alt={blog.title}
+              width={1400}
+              height={860}
+              loading="eager"
+              decoding="async"
+              className="max-h-[38rem] w-full object-cover"
+            />
           </div>
         </article>
       </section>
 
-      <section className="mx-auto max-w-[1440px] px-6 pb-10 lg:px-8">
-        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100">
-          <img
-            src={blog.banner}
-            alt={blog.title}
-            width={1400}
-            height={860}
-            loading="eager"
-            decoding="async"
-            className="h-auto max-h-[32rem] w-full object-cover"
-          />
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-4xl px-6 pb-16 lg:px-8 lg:pb-24">
-        <article>
+      <section className="section-tone-white mx-auto max-w-4xl px-6 pb-16 pt-2 lg:px-8 lg:pb-24">
+        <article className="mx-auto">
           {blog.body ? (
             <div
-              className="blog-content max-w-none text-slate-700"
+              className="blog-content max-w-none text-[1.0625rem] leading-8 text-slate-700 sm:text-lg sm:leading-9"
               dangerouslySetInnerHTML={{ __html: blog.body }}
             />
           ) : (
-            <p className="text-base leading-7 text-slate-700">
+            <p className="text-base leading-8 text-slate-700 sm:text-lg">
               Full article content is not available in this feed right now.
             </p>
           )}
 
-          <div className="mt-10">
+          <div className="mt-14 border-t border-slate-200 pt-6">
             <Link
               href="/blogs"
-              className="inline-flex items-center justify-center rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-brand-deep transition hover:text-brand"
             >
-              Back to blogs
+              <span aria-hidden="true">←</span> Back to all articles
             </Link>
           </div>
         </article>

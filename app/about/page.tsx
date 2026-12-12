@@ -48,8 +48,8 @@ const howItWorks = [
 export default function AboutPage() {
   return (
     <>
-      <section className="mx-auto max-w-[1440px] px-6 pb-12 pt-12 lg:px-8 lg:pt-16">
-        <div className="rounded-[2rem] border border-slate-200 bg-white px-6 py-10 shadow-sm sm:px-8 lg:px-10">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-12 pt-10 sm:px-8 lg:px-10 lg:pt-14">
+        <div className="max-w-5xl pb-8 sm:pb-10">
           <p className="text-xs font-semibold uppercase tracking-[0.32em] text-brand-deep/75">
             About Us
           </p>
@@ -73,9 +73,9 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1440px] px-6 pb-12 lg:px-8">
-        <div className="grid gap-5 md:grid-cols-2">
-          <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-12 sm:px-8 lg:px-10">
+        <div className="grid gap-8 border-y border-slate-200 py-8 md:grid-cols-2 md:gap-12">
+          <article>
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-brand-deep/75">
               Our Mission
             </p>
@@ -84,7 +84,7 @@ export default function AboutPage() {
               homes and workplaces that they can be proud of.”
             </p>
           </article>
-          <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <article>
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-brand-deep/75">
               Our Vision
             </p>
@@ -97,8 +97,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1440px] px-6 pb-12 lg:px-8">
-        <article className="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-12 sm:px-8 lg:px-10">
+        <article className="max-w-5xl border-l-2 border-brand pl-6 sm:pl-8">
           <p className="text-xs font-semibold uppercase tracking-[0.32em] text-brand-deep/75">
             Message From CEO
           </p>
@@ -118,7 +118,7 @@ export default function AboutPage() {
         </article>
       </section>
 
-      <section className="mx-auto max-w-[1440px] px-6 pb-12 lg:px-8">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-12 sm:px-8 lg:px-10">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.32em] text-brand-deep/75">
@@ -134,9 +134,9 @@ export default function AboutPage() {
           {howItWorks.map((step, index) => (
             <article
               key={step.title}
-              className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
+              className="border-t border-slate-200 py-5"
             >
-              <div className="inline-flex size-9 items-center justify-center rounded-lg bg-slate-100 text-sm font-semibold text-slate-900">
+              <div className="text-sm font-semibold text-brand-deep">
                 {index + 1}
               </div>
               <h3 className="mt-4 text-xl font-semibold text-slate-950">{step.title}</h3>
@@ -146,8 +146,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1440px] px-6 pb-16 lg:px-8 lg:pb-24">
-        <div className="rounded-[2rem] border border-slate-200 bg-[linear-gradient(135deg,#ffffff,#f5f9ff)] px-6 py-10 shadow-sm sm:px-8">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-16 sm:px-8 lg:px-10 lg:pb-24">
+        <div className="border-t border-slate-200 pt-8">
           <p className="text-xs font-semibold uppercase tracking-[0.32em] text-brand-deep/75">
             Our Team
           </p>

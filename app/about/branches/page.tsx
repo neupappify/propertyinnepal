@@ -42,8 +42,8 @@ const contact = {
 export default function BranchesPage() {
   return (
     <>
-      <section className="mx-auto max-w-[1440px] px-6 pb-12 pt-12 lg:px-8 lg:pt-16">
-        <div className="rounded-[2rem] border border-slate-200 bg-white px-6 py-10 shadow-sm sm:px-8 lg:px-10">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-10 pt-10 sm:px-8 lg:px-10 lg:pt-14">
+        <div className="max-w-5xl pb-8 sm:pb-10">
           <p className="text-xs font-semibold uppercase tracking-[0.32em] text-brand-deep/75">
             Our Branches
           </p>
@@ -57,13 +57,10 @@ export default function BranchesPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1440px] px-6 pb-12 lg:px-8 lg:pb-16">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-12 sm:px-8 lg:px-10 lg:pb-16">
         <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {branches.map((branch) => (
-            <article
-              key={branch.city}
-              className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md"
-            >
+            <article key={branch.city} className="group">
               <img
                 src={branch.image}
                 alt={`${branch.city} office`}
@@ -71,7 +68,7 @@ export default function BranchesPage() {
                 height={760}
                 loading="lazy"
                 decoding="async"
-                className="mb-4 h-44 w-full rounded-xl border border-slate-200 object-cover"
+                className="mb-5 h-48 w-full rounded-2xl object-cover"
               />
               <p className="text-xs font-semibold uppercase tracking-[0.3em] text-slate-500">
                 Branch Office
@@ -86,7 +83,7 @@ export default function BranchesPage() {
                 href={branch.mapUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-5 inline-flex items-center gap-2 rounded-lg bg-slate-100 px-3 py-2 text-sm font-semibold text-slate-800 transition hover:bg-slate-200"
+                className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-deep transition hover:text-brand"
               >
                 View on map
                 <span aria-hidden>↗</span>
@@ -96,8 +93,8 @@ export default function BranchesPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1440px] px-6 pb-16 lg:px-8 lg:pb-24">
-        <div className="rounded-[2rem] border border-slate-200 bg-[linear-gradient(135deg,#ffffff,#f5f9ff)] px-6 py-10 shadow-sm sm:px-8">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-16 sm:px-8 lg:px-10 lg:pb-24">
+        <div className="border-t border-slate-200 pt-8">
           <p className="text-xs font-semibold uppercase tracking-[0.32em] text-brand-deep/75">
             Main Contact
           </p>
@@ -106,13 +103,13 @@ export default function BranchesPage() {
           </h2>
 
           <div className="mt-6 grid gap-3 text-sm text-slate-700 sm:grid-cols-2">
-            <p className="rounded-xl border border-slate-200 bg-white px-4 py-3">
+            <p className="border-b border-slate-200 py-3">
               <span className="font-semibold">Phone:</span> {contact.phone}
             </p>
-            <p className="rounded-xl border border-slate-200 bg-white px-4 py-3">
+            <p className="border-b border-slate-200 py-3">
               <span className="font-semibold">Email:</span> {contact.email}
             </p>
-            <p className="rounded-xl border border-slate-200 bg-white px-4 py-3 sm:col-span-2">
+            <p className="border-b border-slate-200 py-3 sm:col-span-2">
               <span className="font-semibold">Head Office:</span> {contact.hq}
             </p>
           </div>
