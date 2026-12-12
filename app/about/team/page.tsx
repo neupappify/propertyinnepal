@@ -44,7 +44,7 @@ export default async function TeamPage() {
         </div>
       </section>
 
-      <section className="mx-auto w-full max-w-[1440px] px-6 pb-12 sm:px-8 lg:px-10 lg:pb-16">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-12 pt-4 sm:px-8 sm:pt-6 lg:px-10 lg:pb-16 lg:pt-8">
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {teamMembers.map((member) => (
             <article
