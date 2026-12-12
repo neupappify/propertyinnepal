@@ -727,6 +727,48 @@ export default async function Home() {
         </div>
       </section>
 
+      {recentPreviewListings.length > 0 ? (
+        <section className="mx-auto max-w-[1440px] px-6 py-14 lg:px-8 lg:pl-24 xl:pl-28 2xl:pl-0">
+          <div className="max-w-3xl">
+            <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-3">
+              <LinkedSectionTitle
+                href="/properties"
+                title="Property Collection Now"
+                ariaLabel="View the property collection"
+              />
+            </div>
+            <p className="section-description mt-0.5 max-w-2xl leading-7 text-slate-600">
+              Explore properties currently available across Nepal.
+            </p>
+          </div>
+
+          <DragScrollCarousel className="no-scrollbar -mx-6 mt-6 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth scroll-pl-6 px-6 pb-4 sm:-mx-8 sm:scroll-pl-8 sm:px-8">
+            {recentPreviewListings.slice(0, 8).map((property, index) => (
+              <PremiumPropertyCard
+                key={`collection-${property.id}-${index}`}
+                property={property}
+                className="w-[82vw] max-w-[360px] shrink-0 snap-start sm:w-[46vw] lg:w-[31vw] xl:w-[320px]"
+              />
+            ))}
+            <Link
+              href="/properties"
+              className="inline-flex w-[82vw] max-w-[360px] shrink-0 snap-start flex-col justify-between rounded-[24px] border border-slate-200 bg-slate-50 p-5 text-slate-950 transition-colors duration-300 hover:border-brand-deep hover:text-brand-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300/40 sm:w-[46vw] lg:w-[31vw] xl:w-[320px]"
+            >
+              <span className="text-xl font-bold leading-tight">
+                Find your next property
+              </span>
+              <span className="mt-10 inline-flex items-center gap-2 text-sm font-semibold">
+                Browse all properties
+                <svg viewBox="0 0 24 24" aria-hidden="true" className="size-4 fill-none stroke-current stroke-2">
+                  <path d="M5 12h14" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d="m13 6 6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </span>
+            </Link>
+          </DragScrollCarousel>
+        </section>
+      ) : null}
+
       {latestBlogs.length > 0 ? (
         <section className="mx-auto max-w-[1440px] px-6 py-14 lg:px-8 lg:pl-24 xl:pl-28 2xl:pl-0">
           <div className="max-w-3xl">
